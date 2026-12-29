@@ -1,16 +1,32 @@
+# Hi, I'm Moe 👋
 
+**AWS Certified Solutions Architect – Associate** | Former Cloud Associate at AXA Partners
 
-<!--
-**Mo-Khair-Eddin/Mo-Khair-Eddin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Based in Ireland, with experience in cloud operations, resource governance, cost allocation, and automation across AWS and Azure.
 
-Here are some ideas to get you started:
+Previously founded a restaurant ordering and point-of-sale platform used by independent restaurants in Ireland.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Building
+
+- **Restaurant POS** — Rebuilding a restaurant point-of-sale application from scratch, with an emphasis on automated testing, CI/CD, and reliable infrastructure.
+- Developing practical Linux administration and troubleshooting skills.
+- Strengthening my Python development and cloud automation experience.
+
+## Technical Background
+
+| Area | Technologies |
+|---|---|
+| Cloud | AWS, Azure |
+| Programming | Python, previous exposure to Go |
+| Infrastructure | Terraform, Linux |
+| Cloud Governance | Resource tagging, cost allocation, FinOps |
+| Reporting | Power BI |
+| Collaboration | Git, GitHub, Jira, Scrum |
+
+## Certification
+
+- AWS Certified Solutions Architect – Associate
+
+## Connect
+
+LinkedIn · Ireland · Open to opportunities
