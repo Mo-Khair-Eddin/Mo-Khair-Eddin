@@ -1,6 +1,6 @@
 # Hi, I'm Moe 👋
 
-[AWS Certified Solutions Architect – Associate](https://cp.certmetrics.com/amazon/en/public/verify/credential/c1cd753f07614a6eb4760e89fce52ee9) | Former Cloud Associate at AXA Partners
+[AWS Solutions Architect – Associate](https://cp.certmetrics.com/amazon/en/public/verify/credential/c1cd753f07614a6eb4760e89fce52ee9) | Former Cloud Associate at AXA Partners
 
 Based in Ireland, with experience in cloud operations, resource governance, cost allocation, and automation across AWS and Azure.
 
@@ -25,7 +25,7 @@ Previously founded a restaurant ordering and point-of-sale platform used by inde
 
 ## Certification
 
-- AWS Certified Solutions Architect – Associate
+- [AWS Certified Solutions Architect - Associate](https://cp.certmetrics.com/amazon/en/public/verify/credential/c1cd753f07614a6eb4760e89fce52ee9)
 
 ## Connect
 
