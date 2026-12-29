@@ -17,7 +17,7 @@ Previously founded a restaurant ordering and point-of-sale platform used by inde
 | Area | Technologies |
 |---|---|
 | Cloud | AWS, Azure |
-| Programming | Python, previous exposure to Go |
+| Programming | Python, Go |
 | Infrastructure | Terraform, Linux |
 | Cloud Governance | Resource tagging, cost allocation, FinOps |
 | Reporting | Power BI |
