@@ -29,4 +29,4 @@ Previously founded a restaurant ordering and point-of-sale platform used by inde
 
 ## Connect
 
-LinkedIn · Ireland · Open to opportunities
+[LinkedIn](https://www.linkedin.com/in/mokhammad-khair-eddin-942959418/) · Ireland · Open to opportunities
